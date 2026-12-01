@@ -1,224 +1,51 @@
 # Example luggage tags
 
-Tags for TechSoup's 15 synthetic sample backpacks
-([okf-civic-sample](https://github.com/TechSoup/okf-civic-sample)), plus three cases they don't
-include. All organizations are fictional. TechSoup's keep their `synthetic-` prefix, as TechSoup
-asks. See [../README.md](../README.md) for the fields.
+One file per tag. All organizations are fictional. See [../README.md](../README.md) for the
+fields and [../luggage-tag.schema.json](../luggage-tag.schema.json) for the schema.
 
-```yaml
-name:           # required
-country:
-registration:   # a government registration number, if there is one
-website:        # any URL: the org's own site, a social page, a directory listing
-references:     # who you can ask whether this organization is real
-  - name:       # who the reference is
-    comment:    # the reference's own message, in its words
-    url:        # optional: where to read more
-```
+## Cases TechSoup's samples don't cover
 
-## How the TechSoup tags were drafted
+| File | What it shows |
+|---|---|
+| [nyando-womens-water-group.yaml](nyando-womens-water-group.yaml) | A village group with no registration or website, known through local references |
+| [eastside-youth-media-lab.yaml](eastside-youth-media-lab.yaml) | A fiscally sponsored project with no registration of its own; the sponsor is a reference |
+| [alder-township-toy-drive.yaml](alder-township-toy-drive.yaml) | A small volunteer group that files the IRS e-Postcard (990-N), with no references |
 
-| Line | Taken from the TechSoup bundle |
+## TechSoup's 15 sample backpacks
+
+Drafted from [okf-civic-sample](https://github.com/TechSoup/okf-civic-sample). TechSoup's names
+keep their `synthetic-` prefix, as TechSoup asks.
+
+| File | Country | Registration | Website | References |
+|---|---|---|---|---|
+| [synthetic-black-mountain-workforce-partnership.yaml](synthetic-black-mountain-workforce-partnership.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-central-valley-farmworker-law-center.yaml](synthetic-central-valley-farmworker-law-center.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-corporacion-rio-vivo.yaml](synthetic-corporacion-rio-vivo.yaml) | CO | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-crescent-city-career-lab.yaml](synthetic-crescent-city-career-lab.yaml) | US | yes | yes | TechSoup: PENDING RE-VALIDATION — the determination on file has expired |
+| [synthetic-cumberland-gap-health-cooperative.yaml](synthetic-cumberland-gap-health-cooperative.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-eastside-harvest-collective.yaml](synthetic-eastside-harvest-collective.yaml) | US | yes | yes | TechSoup: ELIGIBLE — with one open flag |
+| [synthetic-frogtown-community-table.yaml](synthetic-frogtown-community-table.yaml) | US | yes | yes | TechSoup: APPROVE, 88% confidence (MODERATE) |
+| [synthetic-fundacja-prawo-i-schronienie.yaml](synthetic-fundacja-prawo-i-schronienie.yaml) | PL | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-gulf-corridor-justice-project.yaml](synthetic-gulf-corridor-justice-project.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-motor-city-trades-institute.yaml](synthetic-motor-city-trades-institute.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-north-star-immigrant-defense.yaml](synthetic-north-star-immigrant-defense.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-nyando-community-health-trust.yaml](synthetic-nyando-community-health-trust.yaml) | KE | yes | yes | TechSoup: INSUFFICIENT EVIDENCE — no determination reached |
+| [synthetic-riverbend-air-alliance.yaml](synthetic-riverbend-air-alliance.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-sierra-foothills-community-health.yaml](synthetic-sierra-foothills-community-health.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+| [synthetic-valle-verde-food-network.yaml](synthetic-valle-verde-food-network.yaml) | US | yes | yes | TechSoup: ELIGIBLE |
+
+| Tag field | Taken from the TechSoup bundle |
 |---|---|
 | `name` | `title` in the main record |
 | `country` | `registration_country` |
 | `registration` | `registration`: the scheme and the ID |
 | `website` | `resource`, the org's website |
-| `references` → `name` | `verifiable_by`, which TechSoup defines as "who you can ask" |
-| `references` → `comment` | the status line of TechSoup's determination in `verification.md` |
-
-## Three more cases
-
-A village group with no registration or website:
-
-```yaml
-name: Nyando Women's Water Group
-country: KE
-registration:
-website:
-references:
-  - name: Kisumu Community Health Network
-    comment: Funds the group's borehole repairs
-  - name: Chief's office, Ahero location
-```
-
-A fiscally sponsored project with no registration of its own:
-
-```yaml
-name: Eastside Youth Media Lab
-country: US
-registration:
-website: https://eastsideyouthmedialab.example.org
-references:
-  - name: Community Arts Fund
-    comment: Fiscal sponsor; US-EIN 00-1000099
-```
-
-A small volunteer group that files the IRS e-Postcard (990-N):
-
-```yaml
-name: Alder Township Toy Drive
-country: US
-registration: US-EIN 00-1000098
-website: https://aldertoydrive.example.org
-references:
-```
-
-## TechSoup's 15 samples
-
-```yaml
-name: synthetic-Black Mountain Workforce Partnership
-country: US
-registration: IRS-EIN 00-1000008
-website: https://synthetic-black-mountain-workforce.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Central Valley Farmworker Law Center
-country: US
-registration: IRS-EIN 00-1000005
-website: https://synthetic-cv-farmworker-law.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Corporación Río Vivo
-country: CO
-registration: NIT 900.000.000-0
-website: https://synthetic-rio-vivo.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Crescent City Career Lab
-country: US
-registration: IRS-EIN 00-1000012
-website: https://synthetic-crescent-city-career-lab.example.org
-references:
-  - name: TechSoup
-    comment: PENDING RE-VALIDATION — the determination on file has expired
-```
-
-```yaml
-name: synthetic-Cumberland Gap Health Cooperative
-country: US
-registration: IRS-EIN 00-1000007
-website: https://synthetic-cumberland-gap-health.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Eastside Harvest Collective
-country: US
-registration: IRS-EIN 00-1000001
-website: https://synthetic-eastside-harvest.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE — with one open flag
-```
-
-```yaml
-name: synthetic-Frogtown Community Table
-country: US
-registration: IRS-EIN 00-1000009
-website: https://synthetic-frogtown-table.example.org
-references:
-  - name: TechSoup
-    comment: APPROVE, 88% confidence (MODERATE)
-```
-
-```yaml
-name: synthetic-Fundacja Prawo i Schronienie
-country: PL
-registration: KRS 0000000000
-website: https://synthetic-prawo-schronienie.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Gulf Corridor Justice Project
-country: US
-registration: IRS-EIN 00-1000011
-website: https://synthetic-gulf-corridor.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Motor City Trades Institute
-country: US
-registration: IRS-EIN 00-1000003
-website: https://synthetic-motor-city-trades.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-North Star Immigrant Defense
-country: US
-registration: IRS-EIN 00-1000010
-website: https://synthetic-north-star-defense.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Nyando Community Health Trust
-country: KE
-registration: Kenya public-benefit-organization framework PBO/0000/0000
-website: https://synthetic-nyando-health.example.org
-references:
-  - name: TechSoup
-    comment: INSUFFICIENT EVIDENCE — no determination reached
-```
-
-```yaml
-name: synthetic-Riverbend Air Alliance
-country: US
-registration: IRS-EIN 00-1000002
-website: https://synthetic-riverbend-air.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Sierra Foothills Community Health
-country: US
-registration: IRS-EIN 00-1000006
-website: https://synthetic-sierra-foothills-health.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
-
-```yaml
-name: synthetic-Valle Verde Food Network
-country: US
-registration: IRS-EIN 00-1000004
-website: https://synthetic-valle-verde.example.org
-references:
-  - name: TechSoup
-    comment: ELIGIBLE
-```
+| `references` → `name` | `verifiable_by` ("who you can ask") |
+| `references` → `comment` | the status line of TechSoup's simulated verification |
 
 ## License
 
-Drafted from [TechSoup/okf-civic-sample](https://github.com/TechSoup/okf-civic-sample)
+Derived from [TechSoup/okf-civic-sample](https://github.com/TechSoup/okf-civic-sample)
 (commit `85dd8c1`), © TechSoup, licensed
-[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Reference comments quote the
-status line of each sample's simulated verification. This page is shared under CC BY-SA 4.0.
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). This folder is shared under
+CC BY-SA 4.0.

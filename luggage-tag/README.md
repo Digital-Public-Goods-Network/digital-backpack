@@ -53,5 +53,5 @@ In OKF files, `name` is stored as `title`.
 
 ## Examples
 
-[examples/README.md](examples/README.md) has tags for TechSoup's 15 sample backpacks, plus a
+[examples/](examples/README.md) has one file per tag: TechSoup's 15 sample backpacks, plus a
 village group, a fiscally sponsored project, and a small volunteer group.
