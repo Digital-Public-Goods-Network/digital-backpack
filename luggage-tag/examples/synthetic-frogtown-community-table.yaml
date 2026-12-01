@@ -1,0 +1,7 @@
+name: synthetic-Frogtown Community Table
+country: US
+registration: IRS-EIN 00-1000009
+website: https://synthetic-frogtown-table.example.org
+references:
+  - name: TechSoup
+    comment: APPROVE, 88% confidence (MODERATE)
