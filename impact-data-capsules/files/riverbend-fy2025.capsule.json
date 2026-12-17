@@ -1,0 +1,249 @@
+[
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Organization",
+    "@id": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasLegalName": "Riverbend Food Pantry Inc",
+    "hasWebAddress": "https://riverbendpantry.example.org",
+    "hasID": "https://riverbendpantry.example.org/OrganizationID/ein123456789",
+    "hasOutcome": [
+      "https://riverbendpantry.example.org/Outcome/fewerskippedmeals"
+    ],
+    "hasIndicator": [
+      "https://riverbendpantry.example.org/Indicator/householdsserved",
+      "https://riverbendpantry.example.org/Indicator/individualsserved",
+      "https://riverbendpantry.example.org/Indicator/childrenservedages017",
+      "https://riverbendpantry.example.org/Indicator/adultsservedages1864",
+      "https://riverbendpantry.example.org/Indicator/olderadultsservedages65",
+      "https://riverbendpantry.example.org/Indicator/fooddistributed",
+      "https://riverbendpantry.example.org/Indicator/homedeliveries",
+      "https://riverbendpantry.example.org/Indicator/householdsskippingfewermeals"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "org:OrganizationID",
+    "@id": "https://riverbendpantry.example.org/OrganizationID/ein123456789",
+    "hasIdentifier": "12-3456789"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Outcome",
+    "@id": "https://riverbendpantry.example.org/Outcome/fewerskippedmeals",
+    "hasName": "Fewer skipped meals",
+    "hasDescription": "Households skip fewer meals since they started coming to the pantry.",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicator": [
+      "https://riverbendpantry.example.org/Indicator/householdsskippingfewermeals"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/householdsserved",
+    "hasName": "Households served",
+    "hasDescription": "Unduplicated households served. Every household registers once a year at intake, so each is counted once per fiscal year however often it visits.",
+    "unitDescription": "households",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/householdsserved2024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/individualsserved",
+    "hasName": "Individuals served",
+    "hasDescription": "Individuals served, from client intake records.",
+    "unitDescription": "individuals",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/individualsserved2024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/childrenservedages017",
+    "hasName": "Children served (ages 0-17)",
+    "hasDescription": "Individuals served who are 17 or younger, from client intake records.",
+    "unitDescription": "individuals",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/childrenservedages0172024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/adultsservedages1864",
+    "hasName": "Adults served (ages 18-64)",
+    "hasDescription": "Individuals served who are 18 to 64, from client intake records.",
+    "unitDescription": "individuals",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/adultsservedages18642024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/olderadultsservedages65",
+    "hasName": "Older adults served (ages 65+)",
+    "hasDescription": "Individuals served who are 65 or older, from client intake records.",
+    "unitDescription": "individuals",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/olderadultsservedages652024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/fooddistributed",
+    "hasName": "Food distributed",
+    "hasDescription": "Pounds of food distributed, from weekly distribution logs.",
+    "unitDescription": "pounds",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/fooddistributed2024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/homedeliveries",
+    "hasName": "Home deliveries",
+    "hasDescription": "Home deliveries made, from weekly distribution logs.",
+    "unitDescription": "deliveries",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/homedeliveries2024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:Indicator",
+    "@id": "https://riverbendpantry.example.org/Indicator/householdsskippingfewermeals",
+    "hasName": "Households skipping fewer meals",
+    "hasDescription": "Households answering yes to \"Since you started coming to the pantry, does your household skip fewer meals?\" Method: annual client survey, May 2025.",
+    "unitDescription": "households",
+    "forOutcome": "https://riverbendpantry.example.org/Outcome/fewerskippedmeals",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc",
+    "hasIndicatorReport": [
+      "https://riverbendpantry.example.org/IndicatorReport/householdsskippingfewermeals2024070120250630"
+    ]
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/householdsserved2024070120250630",
+    "hasName": "Households served, FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "1840"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/householdsserved",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/individualsserved2024070120250630",
+    "hasName": "Individuals served, FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "4960"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/individualsserved",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/childrenservedages0172024070120250630",
+    "hasName": "Children served (ages 0-17), FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "1880"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/childrenservedages017",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/adultsservedages18642024070120250630",
+    "hasName": "Adults served (ages 18-64), FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "2240"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/adultsservedages1864",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/olderadultsservedages652024070120250630",
+    "hasName": "Older adults served (ages 65+), FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "840"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/olderadultsservedages65",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/fooddistributed2024070120250630",
+    "hasName": "Food distributed, FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "612000"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/fooddistributed",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/homedeliveries2024070120250630",
+    "hasName": "Home deliveries, FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "3150"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/homedeliveries",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  },
+  {
+    "@context": "https://ontology.commonapproach.org/contexts/cidsContext.jsonld",
+    "@type": "cids:IndicatorReport",
+    "@id": "https://riverbendpantry.example.org/IndicatorReport/householdsskippingfewermeals2024070120250630",
+    "hasName": "Households skipping fewer meals, FY2025",
+    "value": {
+      "@type": "i72:Measure",
+      "hasNumericalValue": "291"
+    },
+    "startedAtTime": "2024-07-01T00:00:00Z",
+    "endedAtTime": "2025-06-30T23:59:59Z",
+    "forIndicator": "https://riverbendpantry.example.org/Indicator/householdsskippingfewermeals",
+    "forOrganization": "https://riverbendpantry.example.org/Organization/riverbendfoodpantryinc"
+  }
+]
